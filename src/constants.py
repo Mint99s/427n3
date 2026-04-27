@@ -81,8 +81,4 @@ DIRECTION_MAP = {
     pygame.K_s: DOWN,
     pygame.K_a: LEFT,
     pygame.K_d: RIGHT,
-    pygame.K_W: UP,
-    pygame.K_S: DOWN,
-    pygame.K_A: LEFT,
-    pygame.K_D: RIGHT,
 }
