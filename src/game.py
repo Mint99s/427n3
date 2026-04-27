@@ -86,6 +86,7 @@ class SokobanGame:
         # 重开
         elif key == pygame.K_r or key == pygame.K_R:
             self.game_logic.reset_level()
+            self._load_game_objects_images()
         # 暂停
         elif key == pygame.K_p or key == pygame.K_P:
             self.state = PAUSED
@@ -101,6 +102,7 @@ class SokobanGame:
         # 重开关卡
         elif key == pygame.K_r or key == pygame.K_R:
             self.game_logic.reset_level()
+            self._load_game_objects_images()
             self.state = PLAYING
         # 返回菜单
         elif key == pygame.K_ESCAPE:
